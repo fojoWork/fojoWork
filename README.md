@@ -1,5 +1,5 @@
 # Hello
-My name is **Fox Jovic**  
+My name is **Fox Jovic**
 I am 17 and doing a CS degree
 
 ## I am useful with
@@ -18,3 +18,9 @@ I am 17 and doing a CS degree
 
 **CPU Simulator**
 Stack based CPU architecture
+
+**Blog Website**
+I made my own blog website where I can share different topics
+
+**Web Crawler**
+I made a basic multi-threaded webcrawler that can either scrape a website or crawl from a seed URL
