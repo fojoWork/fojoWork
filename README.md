@@ -15,5 +15,6 @@ I am 17 and doing a CS degree
 
 **Teeny HTML Game**
 97 Character playable browser game
+
 **CPU Simulator**
 Stack based CPU architecture
