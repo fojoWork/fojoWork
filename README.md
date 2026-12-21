@@ -14,13 +14,17 @@ I am 17 and doing a CS degree
 ## Notable Achievements
 
 **Teeny HTML Game**
+
 97 Character playable browser game
 
 **CPU Simulator**
+
 Stack based CPU architecture
 
 **Blog Website**
+
 I made my own blog website where I can share different topics
 
 **Web Crawler**
+
 I made a basic multi-threaded webcrawler that can either scrape a website or crawl from a seed URL
